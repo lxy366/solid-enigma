@@ -32,6 +32,14 @@
 | --- | --- |
 | ![阵亡](docs/screenshots/05-fallen.jpeg) | ![结局](docs/screenshots/06-ending.jpeg) |
 
+## 项目演示
+
+运行录屏已上传百度网盘：
+
+- 文件名：`Emulator 2026-12-08 20-17-57.mp4`
+- 链接：https://pan.baidu.com/s/12igMMQDsT7bHePfRJhnh4g?pwd=xnse
+- 提取码：`xnse`
+
 ## 开发环境
 
 - DevEco Studio 5.0.13（Build `DS-233.14475.28.36.5013240`）
